@@ -1,7 +1,8 @@
-### ## Welcome to the WASMIZER wiki!
+### Welcome to the WASMIZER wiki!
 
 WASMIZER has two main parts:
 _1. Repository collection_
+
 _2. Compilation_
 
 ## Repository collection
