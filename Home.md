@@ -1,19 +1,19 @@
 ### ## Welcome to the WASMIZER wiki!
 
 WASMIZER has two main parts:
-1- Repository collection
-2- Compilation
+_1. Repository collection_
+_2. Compilation_
 
-Repository collection
+## Repository collection
 It uses Github search API to collect repositories based on a configuration. In order to run this tool, you need to input your configuration on config.json file.
 Config.json file contains:
 "keywords" --> WASMIZER collects repositories based on the keywords.
-	"date" --> WASMIZER collects repositories based on the date.
-	"stars" --> WASMIZER collects repositories which has more than this number of stars.
-	"forks" --> WASMIZER collects repositories which has more than this number of forks.
-	"size" WASMIZER collects repositories which their size are more than this number (KB).
-	"numOfSymptoms" --> WASMIZER gets symptoms in order to filter the repositories. You can define the number of symptoms and the symptoms in this parameter and following parameters, respectively.
-	"cmakecommand" and "makecommand" --> WASMIZER compile the c/c++ programs based on these command.
+"date" --> WASMIZER collects repositories based on the date.
+"stars" --> WASMIZER collects repositories which has more than this number of stars.
+"forks" --> WASMIZER collects repositories which has more than this number of forks.
+"size" WASMIZER collects repositories which their size are more than this number (KB).
+"numOfSymptoms" --> WASMIZER gets symptoms in order to filter the repositories. You can define the number of symptoms and the symptoms in this parameter and following parameters, respectively.
+"cmakecommand" and "makecommand" --> WASMIZER compile the c/c++ programs based on these command.
 
 Further, there is a lib folder that contains libraries that are needed for WASMIZER. You can import all libraries in the classpath of the project. We tested the WASMIZER on the Eclipse IDE for JAVA Developers.
 
