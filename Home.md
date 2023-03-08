@@ -25,6 +25,9 @@ It uses Github search API to collect repositories based on a configuration. In o
 
 * "cmakecommand" and "makecommand" --> WASMIZER compile the c/c++ programs based on these command.
 
+### Compilation
+In order to use WASMIZER in compilation phase, you should have installed Emscripten on your system. You can use https://emscripten.org/docs/getting_started/downloads.html to install emscripten. We used emscripten docker image. In addition, in order to convert wat files to wasm files, you need to install wat2wasm tool. You can use https://github.com/WebAssembly/wabt for this goal.
+
 Further, there is a lib folder that contains libraries that are needed for WASMIZER. You can import all libraries in the classpath of the project. We tested the WASMIZER on the Eclipse IDE for JAVA Developers.
 
 Then, you can run the WASMIZER by running the WASMIZER/blob/main/src/WASMIZER/WASMIZER_class.java.
